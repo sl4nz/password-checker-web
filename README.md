@@ -15,3 +15,4 @@ python3 checker.py
 ```
 
 *(Note: This is a learning project, do not enter real passwords.)*
+*(If you are running this inside GitHub Codespaces, open `result.html` manually or run `python3 -m http.server 8000` to view it in your browser.)*
